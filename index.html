@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hossam Brand Universe</title>
+    <style>
+        body {
+            margin: 0;
+            background: #050505;
+            color: white;
+            font-family: 'Segoe UI', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .header {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            background: linear-gradient(90deg, #00f2fe, #4facfe);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 10px 30px rgba(79, 172, 254, 0.3);
+        }
+
+        /* حاوية اللوجوهات */
+        .logo-slider {
+            overflow: hidden;
+            padding: 40px 0;
+            white-space: nowrap;
+            position: relative;
+        }
+
+        .logo-track {
+            display: inline-block;
+            animation: scroll 20s linear infinite;
+        }
+
+        .logo-track-reverse {
+            display: inline-block;
+            animation: scroll-reverse 25s linear infinite;
+        }
+
+        .logo-item {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 150px;
+            height: 150px;
+            margin: 0 30px;
+            background: #111;
+            border-radius: 20px;
+            border: 1px solid #222;
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: #555;
+            transition: 0.4s;
+            cursor: pointer;
+            position: relative;
+        }
+
+        /* تأثير لما تلمس اللوجو */
+        .logo-item:hover {
+            border-color: #00f2fe;
+            color: #00f2fe;
+            transform: translateY(-10px) scale(1.1);
+            box-shadow: 0 0 30px rgba(0, 242, 254, 0.4);
+            background: #1a1a1a;
+        }
+
+        /* حركات التحريك */
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        @keyframes scroll-reverse {
+            0% { transform: translateX(-50%); }
+            100% { transform: translateX(0); }
+        }
+
+        /* تظليل الجوانب ليعطي مظهر سينمائي */
+        .logo-slider::before, .logo-slider::after {
+            content: "";
+            position: absolute;
+            top: 0; width: 200px; height: 100%;
+            z-index: 2;
+        }
+        .logo-slider::before { left: 0; background: linear-gradient(to right, #050505, transparent); }
+        .logo-slider::after { right: 0; background: linear-gradient(to left, #050505, transparent); }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>HOSSAM LOGO WORLD</h1>
+        <p>عالم اللوجوهات التفاعلي الخاص بحسام</p>
+    </div>
+
+    <div class="logo-slider">
+        <div class="logo-track">
+            <div class="logo-item">H-PRO</div>
+            <div class="logo-item">GAMER</div>
+            <div class="logo-item">PUBG</div>
+            <div class="logo-item">DEV</div>
+            <div class="logo-item">CYBER</div>
+            <div class="logo-item">TURBO</div>
+            <div class="logo-item">H-PRO</div>
+            <div class="logo-item">GAMER</div>
+            <div class="logo-item">PUBG</div>
+            <div class="logo-item">DEV</div>
+            <div class="logo-item">CYBER</div>
+            <div class="logo-item">TURBO</div>
+        </div>
+    </div>
+
+    <div class="logo-slider" style="margin-top: 20px;">
+        <div class="logo-track-reverse">
+            <div class="logo-item" style="border-radius: 50%;">H</div>
+            <div class="logo-item" style="border-radius: 50%;">S</div>
+            <div class="logo-item" style="border-radius: 50%;">A</div>
+            <div class="logo-item" style="border-radius: 50%;">M</div>
+            <div class="logo-item" style="border-radius: 50%;">★</div>
+            <div class="logo-item" style="border-radius: 50%;">⚡</div>
+            <div class="logo-item" style="border-radius: 50%;">H</div>
+            <div class="logo-item" style="border-radius: 50%;">S</div>
+            <div class="logo-item" style="border-radius: 50%;">A</div>
+            <div class="logo-item" style="border-radius: 50%;">M</div>
+            <div class="logo-item" style="border-radius: 50%;">★</div>
+            <div class="logo-item" style="border-radius: 50%;">⚡</div>
+        </div>
+    </div>
+
+</body>
+</html>
